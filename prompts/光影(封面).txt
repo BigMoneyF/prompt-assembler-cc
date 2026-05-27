@@ -1,0 +1,44 @@
+很好，這一步最適合做成 **固定場景骨架，只替換光影段** 的測試。
+
+你提供的這條基底很好，我會維持它的：
+
+* 場景
+* 構圖
+* 語感
+* 收尾方式
+
+只改 **光影描述**，讓你能直接測試哪一種最穩，之後整理成光影模組。
+
+---
+
+# 1. 清透明亮高亮度版
+
+這條偏電商乾淨感，通常泛用性最高。
+
+```text
+minimal Japanese interior, soft off-white wall, subtle plaster texture, light wooden table, clean and airy environment, calm natural aesthetic, product photography background, Japanese bonsai centered composition, eye-level shot, balanced composition, keep the bonsai as the main subject, integrate naturally into the background, bright diffused daylight from the side, airy natural brightness, light soft shadow on the surface, realistic lighting, fresh depth and atmosphere, clean high-key look, not flat lighting, clean product photography style, high detail, maintain original atmosphere, subtle changes only
+```
+
+---
+
+# 2. 柔和漫射窗光版
+
+這條偏柔和自然，重點是低刺激、低壓迫感。
+
+```text
+minimal Japanese interior, soft off-white wall, subtle plaster texture, light wooden table, clean and airy environment, calm natural aesthetic, product photography background, Japanese bonsai centered composition, eye-level shot, balanced composition, keep the bonsai as the main subject, integrate naturally into the background, soft diffused window light from the side, gentle natural brightness, subtle soft shadow on the surface, realistic lighting, soft depth and atmosphere, clean airy look, not flat lighting, clean product photography style, high detail, maintain original atmosphere, subtle changes only
+```
+
+---
+
+# 3. 溫暖晨光版
+
+這條偏暖一點，但仍然維持乾淨、自然、不過度戲劇化。
+
+```text
+minimal Japanese interior, soft off-white wall, subtle plaster texture, light wooden table, clean and airy environment, calm natural aesthetic, product photography background, Japanese bonsai centered composition, eye-level shot, balanced composition, keep the bonsai as the main subject, integrate naturally into the background, warm natural morning light from the side, soft bright daylight, light soft shadow on the surface, realistic lighting, warm depth and atmosphere, clean luminous look, not flat lighting, clean product photography style, high detail, maintain original atmosphere, subtle changes only
+```
+
+---
+
+

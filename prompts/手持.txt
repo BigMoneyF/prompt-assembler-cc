@@ -1,0 +1,39 @@
+
+---
+
+## 4. 商品攝影語言版｜比較像正式商品頁手持圖
+
+這條比較偏「乾淨高級的商品頁比例展示圖」，攝影語言更明確。
+
+```text
+minimal wabi-sabi interior, neutral beige wall with subtle texture, wooden table with natural grain, clean and minimal product photography background, Japanese aesthetic, hand-held bonsai product photography, natural size-reference view, eye-level hand-held shot, balanced composition, keep the bonsai as the main subject, preserve the original hand-held camera angle and natural product perspective, integrate naturally into the background, soft natural side light, warm morning sunlight, visible soft shadow on the wooden surface, realistic lighting, natural depth and atmosphere, not flat lighting, refined product photography style, high detail, maintain original atmosphere, subtle changes only
+```
+
+這條關鍵是：
+
+```text
+hand-held bonsai product photography
+natural size-reference view
+eye-level hand-held shot
+```
+
+---
+
+## 5. 最自然生活感版｜像真實拍攝的手拿情境
+
+如果你希望手持照不要太像制式商品圖，而更像「真實自然又高質感的生活拍攝」，這條適合測。
+
+```text
+minimal wabi-sabi interior, neutral beige wall, subtle texture, wooden table with natural grain, clean and minimal environment, Japanese aesthetic, natural lifestyle product photography background, hand-held Japanese bonsai in a relaxed natural composition, authentic hand-held perspective, balanced composition, keep the bonsai as the main subject, preserve the original natural holding angle and realistic relationship between the hand and the bonsai, integrate naturally into the background, soft natural sunlight from the side, warm morning light, visible soft shadow on the wooden surface, realistic lighting, gentle depth and atmosphere, not flat lighting, natural product photography style, high detail, maintain original atmosphere, subtle changes only
+```
+
+這條比較強調：
+
+```text
+relaxed natural composition
+authentic hand-held perspective
+natural lifestyle product photography background
+```
+
+---
+

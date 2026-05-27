@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>盆栽商品圖 Prompt 組裝器</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header">
+    <h1>🌿 盆栽商品圖 Prompt 組裝器</h1>
+    <p class="subtitle">選 4 張卡片，下方自動產生可複製的 prompt</p>
+  </header>
+
+  <main>
+    <!-- 預設組合 -->
+    <section class="presets">
+      <h2><span class="num">⚡</span> 一鍵套用驗證組合</h2>
+      <div class="preset-buttons" id="preset-buttons"></div>
+    </section>
+
+    <!-- ⓪ 主題類型 -->
+    <section class="module" data-module="subject">
+      <h2><span class="num">⓪</span> 主題類型 — 日式盆栽 還是 室內植物？</h2>
+      <div class="card-grid" id="grid-subject"></div>
+    </section>
+
+    <!-- ① 用途 -->
+    <section class="module" data-module="purpose">
+      <h2><span class="num">①</span> 用途 — 這張圖要拍什麼？</h2>
+      <div class="card-grid" id="grid-purpose"></div>
+    </section>
+
+    <!-- ② 場景 -->
+    <section class="module" data-module="scene">
+      <h2><span class="num">②</span> 場景 — 背景與桌面長怎樣？</h2>
+      <div class="card-grid" id="grid-scene"></div>
+    </section>
+
+    <!-- ③ 展示台 -->
+    <section class="module" data-module="stand">
+      <h2><span class="num">③</span> 展示台 — 盆栽底下要放什麼？（可選）</h2>
+      <div class="card-grid" id="grid-stand"></div>
+    </section>
+
+    <!-- ④ 光影 -->
+    <section class="module" data-module="lighting">
+      <h2><span class="num">④</span> 光影 — 光怎麼打？</h2>
+      <div class="card-grid" id="grid-lighting"></div>
+    </section>
+
+    <!-- ⑤ 質感 -->
+    <section class="module" data-module="tail">
+      <h2><span class="num">⑤</span> 質感 — 整體風格收尾</h2>
+      <div class="card-grid" id="grid-tail"></div>
+    </section>
+
+    <!-- 增強選項 -->
+    <section class="enhance-options" data-module="enhance">
+      <h2><span class="num">✨</span> 增強選項 — 可選</h2>
+      <p class="hint">勾選後會強制 AI 重新打光植物，融合度更好（推薦開啟）</p>
+      <label class="toggle-card">
+        <input type="checkbox" id="toggle-relight" />
+        <span class="toggle-label">套用 Relight 強化版（解決「貼圖感」問題）</span>
+      </label>
+    </section>
+
+    <!-- 結果區 -->
+    <section class="output">
+      <div class="output-box">
+        <div class="output-header">
+          <h2>✨ 組好的 Prompt</h2>
+          <span class="char-count" id="char-count">字數：0</span>
+        </div>
+        <textarea id="prompt-output" readonly placeholder="請從上方四個區塊各選一張卡片，這裡會自動產生 prompt..."></textarea>
+        <button class="copy-btn" id="copy-prompt">📋 一鍵複製 Prompt</button>
+      </div>
+
+      <div class="output-box negative">
+        <div class="output-header">
+          <h2>🚫 Negative Prompt（避免出錯，已預先帶入）</h2>
+        </div>
+        <textarea id="negative-output" readonly></textarea>
+        <button class="copy-btn" id="copy-negative">📋 複製 Negative</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>選擇會自動儲存，下次打開仍在 · 蝦皮商品圖適用</p>
+  </footer>
+
+  <!-- Toast 提示 -->
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
